@@ -1,0 +1,9 @@
+body{
+    background-color: cornsilk;
+    text-align: center;
+}
+#titulo{
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    color: indigo;
+}
